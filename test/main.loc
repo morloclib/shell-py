@@ -1,4 +1,4 @@
-module test-shell-py (test)
+module shell-py.test (test)
 
 import shell.test (test)
 import shell-py

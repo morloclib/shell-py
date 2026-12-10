@@ -10,7 +10,7 @@ import fnmatch
 import re
 import sys
 
-from mlc_types.shell import FileKind
+from mlc_types.std.shell import FileKind
 
 
 # ============================================================================
